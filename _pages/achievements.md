@@ -2,10 +2,9 @@
 title: "Awards & Leadership"
 permalink: /achievements/
 ---
-[English](/achievements/) | [Türkçe](/tr/achievements/)
 
 ## TÜBİTAK 2242 — 2019
-First place, Konya Regional Research Project Competition; qualified for the national finals at TEKNOFEST. Team: Emre Aslan and Hasan Deniz. Academic advisor: Ali Hakan Işık.
+First place, Regional Research Project Competition; qualified for the national finals at TEKNOFEST. Team: Emre Aslan and Hasan Deniz. Academic advisor: Ali Hakan Işık.
 
 [Press coverage — Bomba15](https://www.bomba15.com/makulu-ogrencilerin-tubitak-basarisi)
 
@@ -14,4 +13,4 @@ Founder and founding president, Burdur Mehmet Akif Ersoy University. Organized t
 
 [University society page](https://sksdb.mehmetakif.edu.tr/content/15704/bilgisayar-muhendisligi-toplulugu)
 
-[View official document](/files/student-society-president-2018.pdf) · [Verify document](https://ebys.mehmetakif.edu.tr/enVision/Dogrula/A548E1N)
+[View official document]({{ '/files/student-society-president-2018.pdf' | relative_url }}) · [Verify document](https://ebys.mehmetakif.edu.tr/enVision/Dogrula/A548E1N)
