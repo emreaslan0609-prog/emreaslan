@@ -9,7 +9,7 @@ Yapay zekâ, blockchain mühendisliği, yazılım geliştirme ve uygulamalı mat
 
 2019 yılında Burdur Mehmet Akif Ersoy Üniversitesi Bilgisayar Mühendisliği bölümünden mezun oldum. Ayrıca Anadolu Üniversitesi Adalet ön lisans programını tamamladım.
 
-2016 yılında Bilgisayar Mühendisliği Topluluğunu kurdum ve 2019 yılına kadar kurucu başkanlık görevini yürüttüm. Akademik çalışmalarım derin öğrenme, bilgisayarlı görü ve nesne tanıma üzerine yoğunlaşmıştır. 2019 yılında ICAIAME konferansında araştırmamı sundum. Aynı yıl TÜBİTAK 2242 Bölge Yarışması'nda birincilik elde ederek TEKNOFEST Türkiye finallerine katılma hakkı kazandım.
+2016 yılında Bilgisayar Mühendisliği Topluluğunu kurdum ve 2019 yılına kadar kurucu başkanlık görevini yürüttüm. Akademik çalışmalarım derin öğrenme, bilgisayarlı görü ve nesne tanıma üzerine yoğunlaşmıştır. 2019 yılında ICAIAME konferansında araştırmamı sundum. Aynı yıl TÜBİTAK 2242 Araştırma Projeleri Yarışması'nda birincilik elde ettim (bölge aşaması).
 
 2020–2021 döneminde özel blockchain ağları, merkeziyetsiz uygulamalar, akıllı sözleşmeler, merkeziyetsiz borsa teknolojileri ve launchpad platformları üzerine çalıştım. Sonraki çalışmalarım teknoloji girişimciliği ve yazılım ürünlerine odaklanmıştır.
 
@@ -19,5 +19,6 @@ Teknoloji dışında satranç, bilimsel araştırmalar ve sürekli öğrenme ile
 
 ## İletişim
 
+- [bilgi@emreaslan.net](mailto:bilgi@emreaslan.net)
 - [X](https://x.com/Emre_Aslann)
 - [Chess.com](https://www.chess.com/member/emreaslangm)
