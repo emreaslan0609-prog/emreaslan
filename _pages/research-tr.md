@@ -2,7 +2,6 @@
 title: "Araştırma Alanları ve Teknik Yetenekler"
 permalink: /tr/research/
 ---
-[English](/research/) | [Türkçe](/tr/research/)
 
 ## Araştırma alanları
 Yapay zekâ, makine öğrenmesi, derin öğrenme, bilgisayarlı görü, büyük dil modelleri, otonom yapay zekâ ajanları, uygulamalı matematik, dağıtık sistemler ve kuantum hesaplama.
