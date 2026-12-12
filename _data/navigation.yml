@@ -11,5 +11,17 @@ main:
     url: /achievements/
   - title: "CV"
     url: /cv/
-  - title: "Türkçe"
-    url: /tr/
+
+tr:
+  - title: "Eğitim"
+    url: /tr/education/
+  - title: "Araştırma"
+    url: /tr/research/
+  - title: "Yayınlar"
+    url: /tr/publications/
+  - title: "Girişimler"
+    url: /tr/ventures/
+  - title: "Başarılar"
+    url: /tr/achievements/
+  - title: "Özgeçmiş"
+    url: /tr/cv/
