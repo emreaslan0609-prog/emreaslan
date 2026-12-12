@@ -12,4 +12,4 @@ Research presentation at the International Conference on Artificial Intelligence
 
 Türkçe: TensorFlow ve Derin Öğrenme ile Nesne Tanıma Uygulaması.
 
-[Presentation certificate](/files/icaiame-2019-certificate.jpg)
+[Presentation certificate]({{ '/files/icaiame-2019-certificate.jpg' | relative_url }})
