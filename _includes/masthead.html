@@ -1,13 +1,27 @@
 {% include base_path %}
+{% assign prefix = page.url | slice: 0, 4 %}
+{% assign nav = site.data.navigation.main %}
+{% assign home = '/' %}
+{% assign switch_label = 'Türkçe' %}
+{% assign switch_url = '/tr/' %}
+{% assign supported = '/,/education/,/research/,/publications/,/ventures/,/achievements/,/cv/' | split: ',' %}
+{% if supported contains page.url %}{% assign switch_url = page.url | prepend: '/tr' %}{% endif %}
+{% if page.url contains '/publication/' %}{% assign switch_url = '/tr/publications/' %}{% endif %}
+{% if prefix == '/tr/' %}
+  {% assign nav = site.data.navigation.tr %}
+  {% assign home = '/tr/' %}
+  {% assign switch_label = 'English' %}
+  {% assign switch_url = page.url | remove_first: '/tr' %}
+{% endif %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
-            <a href="{{ base_path }}/">{{ site.title }}</a>
+            <a href="{{ home | relative_url }}">{{ site.title }}</a>
           </li>
-          {% for link in site.data.navigation.main %}
+          {% for link in nav %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
             {% else %}
@@ -17,6 +31,7 @@
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}
+          <li class="masthead__menu-item"><a href="{{ switch_url | relative_url }}">{{ switch_label }}</a></li>
           <li id="theme-toggle" class="masthead__menu-item persist tail">
             <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
           </li>
