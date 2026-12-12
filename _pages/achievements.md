@@ -4,7 +4,7 @@ permalink: /achievements/
 ---
 
 ## TÜBİTAK 2242 First Place — 2019
-First place in the regional stage of the Research Project Competition. Team: Emre Aslan and Hasan Deniz. Academic advisor: Ali Hakan Işık.
+First place at the TÜBİTAK 2242 Research Project Competition held in Konya. Team: Emre Aslan and Hasan Deniz. Academic advisor: Ali Hakan Işık.
 
 [Press coverage — Bomba15](https://www.bomba15.com/makulu-ogrencilerin-tubitak-basarisi)
 
