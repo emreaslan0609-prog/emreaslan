@@ -16,7 +16,7 @@ Computer Engineer & Technology Entrepreneur — Antalya, Türkiye.
 
 ## Academic activities
 - ICAIAME 2019 research presentation on object recognition with TensorFlow and deep learning.
-- TÜBİTAK 2242 regional first place, 2019; qualified for national finals.
+- **TÜBİTAK 2242 First Place (2019)** — regional stage.
 - Founder and founding president, Computer Engineering Student Society, 2016–2019.
 
 ## Further information
