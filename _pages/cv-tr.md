@@ -15,7 +15,7 @@ Bilgisayar Mühendisi ve Teknoloji Girişimcisi — Antalya, Türkiye.
 
 ## Akademik faaliyetler
 - ICAIAME 2019, TensorFlow ve derin öğrenme ile nesne tanıma araştırma sunumu.
-- TÜBİTAK 2242 Bölge Birinciliği, 2019; Türkiye finallerine katılma hakkı.
+- **TÜBİTAK 2242 Birinciliği (2019)** — bölge aşaması.
 - Bilgisayar Mühendisliği Topluluğu kurucu başkanı, 2016–2019.
 
 [Araştırma ve yetenekler]({{ '/tr/research/' | relative_url }}) · [Girişimler]({{ '/tr/ventures/' | relative_url }}) · [Başarılar]({{ '/tr/achievements/' | relative_url }}) · [X](https://x.com/Emre_Aslann) · [Chess.com](https://www.chess.com/member/emreaslangm)
