@@ -3,8 +3,8 @@ title: "Başarılar ve Liderlik"
 permalink: /tr/achievements/
 ---
 
-## TÜBİTAK 2242 — 2019
-Bölge Araştırma Projeleri Yarışması birinciliği ve TEKNOFEST Türkiye finallerine katılma hakkı. Ekip: Emre Aslan ve Hasan Deniz. Akademik danışman: Ali Hakan Işık.
+## TÜBİTAK 2242 Birinciliği — 2019
+Araştırma Projeleri Yarışması birinciliği (bölge aşaması). Ekip: Emre Aslan ve Hasan Deniz. Akademik danışman: Ali Hakan Işık.
 
 [Basında — Bomba15](https://www.bomba15.com/makulu-ogrencilerin-tubitak-basarisi)
 
