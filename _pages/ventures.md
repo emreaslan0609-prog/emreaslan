@@ -2,7 +2,6 @@
 title: "Ventures"
 permalink: /ventures/
 ---
-[English](/ventures/) | [Türkçe](/tr/ventures/)
 
 ## Founder
 - 2024 — [Chatorya](https://chatorya.com)
