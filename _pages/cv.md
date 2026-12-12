@@ -3,7 +3,6 @@ title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 ---
-[English](/cv/) | [Türkçe](/tr/cv/)
 
 ## Emre Aslan
 Computer Engineer & Technology Entrepreneur — Antalya, Türkiye.
@@ -17,8 +16,8 @@ Computer Engineer & Technology Entrepreneur — Antalya, Türkiye.
 
 ## Academic activities
 - ICAIAME 2019 research presentation on object recognition with TensorFlow and deep learning.
-- TÜBİTAK 2242 Konya regional first place, 2019; qualified for national finals.
+- TÜBİTAK 2242 regional first place, 2019; qualified for national finals.
 - Founder and founding president, Computer Engineering Student Society, 2016–2019.
 
 ## Further information
-[Research and skills](/research/) · [Ventures](/ventures/) · [Awards](/achievements/) · [X](https://x.com/Emre_Aslann) · [Chess.com](https://www.chess.com/member/emreaslangm)
+[Research and skills]({{ '/research/' | relative_url }}) · [Ventures]({{ '/ventures/' | relative_url }}) · [Awards]({{ '/achievements/' | relative_url }}) · [X](https://x.com/Emre_Aslann) · [Chess.com](https://www.chess.com/member/emreaslangm)
