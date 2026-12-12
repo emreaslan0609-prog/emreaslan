@@ -9,6 +9,8 @@ main:
     url: /ventures/
   - title: "Awards"
     url: /achievements/
+  - title: "Blog"
+    url: /blog/
   - title: "CV"
     url: /cv/
 
@@ -23,5 +25,7 @@ tr:
     url: /tr/ventures/
   - title: "Başarılar"
     url: /tr/achievements/
+  - title: "Blog"
+    url: /tr/blog/
   - title: "Özgeçmiş"
     url: /tr/cv/
