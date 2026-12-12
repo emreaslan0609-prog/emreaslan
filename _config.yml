@@ -13,9 +13,9 @@ title : "Emre Aslan"
 title_separator          : "-"
 name : &name "Emre Aslan"
 description : &description "Computer Engineer and Technology Entrepreneur"
-url : https://emreaslan.net
+url : "https://emreaslan0609-prog.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl : ""
+baseurl : "/emreaslan"
 repository : "emreaslan0609-prog/emreaslan"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
