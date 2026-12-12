@@ -6,6 +6,7 @@
 {% assign switch_url = '/tr/' %}
 {% assign supported = '/,/education/,/research/,/publications/,/ventures/,/achievements/,/cv/' | split: ',' %}
 {% if supported contains page.url %}{% assign switch_url = page.url | prepend: '/tr' %}{% endif %}
+{% if page.url contains '/blog/' %}{% assign switch_url = page.url | prepend: '/tr' %}{% endif %}
 {% if page.url contains '/publication/' %}{% assign switch_url = '/tr/publications/' %}{% endif %}
 {% if prefix == '/tr/' %}
   {% assign nav = site.data.navigation.tr %}
